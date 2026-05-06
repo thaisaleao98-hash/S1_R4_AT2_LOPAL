@@ -1,0 +1,27 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="exercicio 1 flowgorith impar e par"/>
+        <attribute name="authors" value="I1HSA"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-04-13 10:01:28 "/>
+        <attribute name="created" value="STFIU0E7RUNGUDUxMk4xMjYyODQ0OzIwMjYtMDQtMTM7IjA5OjM5OjIyICI7MjQxOQ=="/>
+        <attribute name="edited" value="STFIU0E7RUNGUDUxMk4xMjYyODQ0OzIwMjYtMDQtMTM7IjEwOjAxOjI4ICI7MTsyNTE0"/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="N&#250;mero" type="Integer" array="False" size=""/>
+            <output expression="&quot;Digite um n&#250;mero inteiro:&quot;" newline="True"/>
+            <input variable="N&#250;mero"/>
+            <if expression="N&#250;mero%2=0">
+                <then>
+                    <output expression="&quot;O n&#250;mero &#233; par&quot;" newline="True"/>
+                </then>
+                <else>
+                    <output expression="&quot;O n&#250;mero &#233; impar&quot;" newline="True"/>
+                </else>
+            </if>
+        </body>
+    </function>
+</flowgorithm>
